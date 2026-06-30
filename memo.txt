@@ -9,8 +9,17 @@ Prisma
 CloudFlare
 - images 업로드 + stream(동영상 or 라이브 스트림)
 
+npx create-next-app
+
 ----------------------------------------------------------------------
 
-npx create-next-app
+tailwind css
+- 생산성
+- Utility first css 프레임워크
+- 작은 clasName이 가득한 겁나큰 css파일
+  - class를 html요소에 추가하기만함
+
+- 유용한 class가 많이 정의되어있다.
+- intellisense 설치하면 삶의 질이 올라간다.
 
 ----------------------------------------------------------------------
